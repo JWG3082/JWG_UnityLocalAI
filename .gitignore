@@ -36,3 +36,6 @@ Models/
 *.bak
 *.tmp
 UnityLocalAIBackups/
+
+# LocalLLM chat logs (may contain project details)
+LocalLLMLogs/

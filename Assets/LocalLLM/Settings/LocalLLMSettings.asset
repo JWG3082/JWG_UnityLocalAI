@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad9a7b860cb9a4093e70a4d4ba069e, type: 3}
+  m_Name: LocalLLMSettings
+  m_EditorClassIdentifier: LocalLLM.Editor::LocalLLM.Editor.LocalLLMSettings
+  unityCliPath: 
+  unityCliArguments: mcp --non-interactive --no-banner --no-color
+  unityCliAppendProjectPath: 1
+  clientName: LocalLLM
+  protocolVersion: 2025-06-18
+  initializeTimeout: 30
+  requestTimeout: 120
+  logRelayStderr: 0
+  logTraffic: 0
+  ollamaUrl: http://localhost:11434
+  model: qwen3.5:9b
+  hiddenModelPrefixes:
+  - phi4
+  numCtx: 16384
+  temperature: 0.2
+  think: 1
+  numPredict: 2048
+  keepAlive: 30m
+  chatTimeout: 300
+  systemPrompt: "\uB108\uB294 Unity \uC5D0\uB514\uD130 \uC548\uC5D0\uC11C \uB3D9\uC791\uD558\uB294 \uB3C4\uC6B0\uBBF8\uB2E4. \uD55C\uAD6D\uC5B4\uB85C \uAC04\uACB0\uD558\uAC8C \uB2F5\uD55C\uB2E4.\nUnity \uC52C\xB7\uC5D0\uC14B\xB7\uCF58\uC194 \uC815\uBCF4\uAC00 \uD544\uC694\uD560 \uB54C\uB9CC \uB3C4\uAD6C\uB97C \uD638\uCD9C\uD558\uACE0, \uB3C4\uAD6C \uACB0\uACFC\uB97C \uADFC\uAC70\uB85C \uB2F5\uD55C\uB2E4.\nUnity_RunCommand\uC758 Code\uB294 `internal class CommandScript : IRunCommand` \uD615\uC2DD\uC758 C# \uCF54\uB4DC\uC5EC\uC57C \uD55C\uB2E4."
+  maxHistoricalContextChars: 6000
+  historyAsPlainText: 1
+  focusToolsPerRequest: 1
+  inspectorAssignmentValuePattern: "(?<value>-?\\d+(?:\\.\\d+)?)\\s*(?:\uCD08|\uC73C\uB85C|\uB85C)"
+  inspectorOnlyRequestPattern: "(?:Inspector|\uC778\uC2A4\uD399\uD130)\\s*(?:\uAC12)?\\s*\uB9CC|\uC2A4\uD06C\uB9BD\uD2B8(?:\\s*\uCF54\uB4DC)?(?:\uB294|\uB97C)?\\s*\uC218\uC815\uD558\uC9C0"
+  componentRequestPattern: "(?:\uCEF4\uD3EC\uB10C\uD2B8|component|Rigidbody|Collider).*(?:\uBD99\uC5EC|\uBD80\uCC29|\uCD94\uAC00|\uC81C\uAC70|\uC0AD\uC81C)|\uC2A4\uD06C\uB9BD\uD2B8.*(?:\uBD99\uC5EC|\uBD80\uCC29)|(?:\uBD99\uC5EC|\uBD80\uCC29).*(?:\uC2A4\uD06C\uB9BD\uD2B8|\uCEF4\uD3EC\uB10C\uD2B8)"
+  sceneObjectRequestPattern: "(?:\uC624\uBE0C\uC81D\uD2B8|\uAC1D\uCCB4|\uD050\uBE0C|\uC2A4\uD53C\uC5B4|Cube|Sphere).*(?:\uC0DD\uC131|\uB9CC\uB4E4)|(?:\uC0DD\uC131|\uB9CC\uB4E4).*(?:\uC624\uBE0C\uC81D\uD2B8|\uAC1D\uCCB4|\uD050\uBE0C|\uC2A4\uD53C\uC5B4|Cube|Sphere)"
+  sourceEditRequestPattern: "(?:\uC2A4\uD06C\uB9BD\uD2B8|\uCF54\uB4DC|\uC18C\uC2A4).*(?:\uC218\uC815|\uD3B8\uC9D1|\uBCC0\uACBD|(?:\uBCC0\uC218|\uD544\uB4DC).*(?:\uCD94\uAC00|\uC0AD\uC81C|\uC81C\uAC70))|\\.cs.*(?:\uC218\uC815|\uCD94\uAC00|\uBCC0\uACBD)|(?:\uC0C9\uC0C1|\uC0C9|\uCEEC\uB7EC|color)\\s*\uC21C\uC11C|\uB85C\uC9C1|\uD568\uC218|\uBA54\uC11C\uB4DC"
+  inspectorRequestPattern: "Inspector|\uC778\uC2A4\uD399\uD130|^\\s*(?:(?:\uADF8\uB7FC|\uADF8\uB7EC\uBA74|\uC774\uBC88\uC5D4|\uC774\uBC88\uC5D0\uB294|\uB2E4\uC2DC)\\s*)?\\d+(?:\\.\\d+)?\\s*(?:\uCD08|\uAC1C|\uBC30)?\\s*(?:\uB85C|\uC73C\uB85C)"
+  hideConsoleToolsUnlessAsked: 1
+  replaceResolvedErrorEcho: 1
+  verifyFinalAnswer: 1
+  finalAnswerToolMentionPattern: "(?:current_scene_\\w+|console_(?:get|status)|editor_status|get_info|script_(?:read|save)|material_\\w+).{0,20}(?:\uD638\uCD9C|\uC2E4\uD589|\uC0AC\uC6A9)\\s*(?:\uD558\uC138\uC694|\uD574\\s*\uC8FC\uC138\uC694|\uD558\uC2ED\uC2DC\uC624|\uD574\uC57C)|(?:\uD638\uCD9C|\uC2E4\uD589)\\s*\uD558\uC138\uC694|\\bcall\\s+\\w+_\\w+"
+  finalAnswerAlreadyPattern: "\uC774\uBBF8\\s*(?:\uC874\uC7AC|\uC788|\uC124\uC815|\uB418\uC5B4|\uB3FC|\uC801\uC6A9|\uAC19\uC740|\uBCC0\uACBD)|already\\s+(?:exists?|set|there|applied)"
+  finalAnswerMinChars: 20
+  consoleRequestPattern: "\uCF58\uC194|console|\uC5D0\uB7EC|\uC624\uB958|error|\uB85C\uADF8|log|\uACBD\uACE0|warning|\uCEF4\uD30C\uC77C"
+  useMcpTools: 1
+  readOnlyMode: 0
+  currentSceneOnly: 1
+  readOnlyTools:
+  - console_get
+  - console_status
+  - editor_status
+  - scene_list_open
+  - scene_get_hierarchy
+  - gameobject_find
+  - gameobject_get_selection
+  - component_get_fields
+  - asset_find
+  - asset_read_text
+  - Unity_GetConsoleLogs
+  - Unity_AssetGeneration_GetModels
+  allowedTools: []
+  requireApproval: 0
+  autoApproveTools:
+  - Unity_GetConsoleLogs
+  - Unity_Camera_Capture
+  - Unity_SceneView_*
+  - Unity_AssetGeneration_GetModels
+  maxToolRounds: 8
+  maxToolDescriptionChars: 1500
+  maxToolResultChars: 4000
+  sceneInfoMaxObjects: 30
+  parseTextToolCalls: 1
+  fillSceneHandleFromBatchInfo: 1
+  prefetchSceneInfo: 1
+  sceneEditRequestPattern: "\uC0DD\uC131|\uB9CC\uB4E4|\uC0AD\uC81C|\uC9C0\uC6CC|\uC5C6\uC560|\uD65C\uC131|\uBD80\uBAA8|\uC790\uC2DD|\uC62E\uACA8|\uC774\uB3D9|\uD68C\uC804|\uD06C\uAE30|\uC704\uCE58|\uC774\uB984|\uBC14\uAFD4|\uBCC0\uACBD|\uC124\uC815|\uCD94\uAC00|\uC81C\uAC70|\uBD99\uC5EC|\uBD80\uCC29|\uC18D\uC131|\uCEF4\uD3EC\uB10C\uD2B8|\uC800\uC7A5"
+  parentRelationPatterns:
+  - "(?<parent>[A-Za-z0-9_\\-]+)\\s*(?:\uC740|\uB294|\uC774|\uAC00|\uC744|\uB97C)\\s*(?<child>[A-Za-z0-9_\\-]+)\\s*\uC758\\s*\uBD80\uBAA8"
+  - "(?<child>[A-Za-z0-9_\\-]+)\\s*(?:\uC740|\uB294|\uC774|\uAC00|\uC744|\uB97C)\\s*(?<parent>[A-Za-z0-9_\\-]+)\\s*\uC758\\s*(?:\uC790\uC2DD|\uD558\uC704|child)"
+  - "(?<child>[A-Za-z0-9_\\-]+)\\s*(?:\uC744|\uB97C)\\s*(?<parent>[A-Za-z0-9_\\-]+)\\s*(?:\uBC11|\uC544\uB798|\uC548)\\s*(?:\uC5D0|\uC73C\uB85C|\uB85C)"
+  rejectUnchangedScriptSave: 1
+  inferCreatePrimitiveFromName: 1
+  skipRepeatedToolCalls: 1
+  handleMultiTargetChanges: 1
+  guardUnrequestedSceneTargets: 1
+  multiTargetInstructions: One request may name several objects or several changes. Make one tool call for EVERY requested target and change, using each target's own ID/path and values. Do not give the final answer until all of them have been called. Do not change objects the user did not ask for. When a request explicitly marks one target as missing, do not query that name alone or let it block the others; use the full fresh scene list, change every requested target that exists, and treat an unlisted name as missing without another filtered lookup. If a requested object does not exist in the current_scene_get_info result, still change the others, do not substitute another object, and say in the final answer (in Korean) which name was not found.
+  explicitMissingObjectPattern: "(?:\uC5C6\uB294|\uC874\uC7AC\uD558\uC9C0\\s*\uC54A\uB294)\\s*(?:\uC624\uBE0C\uC81D\uD2B8|\uAC1D\uCCB4)?\\s*(?<name>[A-Za-z_][A-Za-z0-9_-]*|[\\p{L}\\p{N}_-]+)"
+  notFoundSentencePattern: "\uCC3E(?:\uC9C0|\uC744\\s*\uC218)\\s*(?:\uBABB|\uC5C6)|\uC874\uC7AC\uD558\uC9C0\\s*\uC54A|not\\s+found|does\\s+not\\s+exist"
+  missingObjectAnswerPattern: "\uC5C6(?:\uC2B5\uB2C8\uB2E4|\uC5B4|\uC73C\uBBC0\uB85C|\uC73C\uB2C8|\uB124\uC694|\uB2E4)|\uCC3E(?:\uC9C0|\uC744\\s*\uC218)\\s*(?:\uBABB|\uC5C6)|\uC874\uC7AC\uD558\uC9C0\\s*\uC54A|not\\s+found|does\\s+not\\s+exist"
+  maxIdenticalFailures: 2
+  detectSourceEditByScriptName: 1
+  codeEditCuePattern: "Debug\\.\\w+|[A-Za-z_]\\w*\\([^)]*\\)|(?:\uB85C\uADF8|\uCD9C\uB825)\\s*(?:\uBB38\uAD6C|\uBA54\uC2DC\uC9C0|\uB0B4\uC6A9)|(?<![A-Za-z_])(?:Awake|Start|Update|FixedUpdate|LateUpdate|OnEnable|OnDisable|OnDestroy|OnTrigger\\w*|OnCollision\\w*)(?![A-Za-z_])|\uBA54\uC11C\uB4DC|\uBA54\uC18C\uB4DC|\uD568\uC218|\uCF54\uB8E8\uD2F4|\uB77C\uC774\uD504\\s*\uC0AC\uC774\uD074"
+  memberAddCuePattern: "(?:\uBCC0\uC218|\uD544\uB4DC)\\s*(?:\uB97C|\uC744|\uB85C|\uB3C4)?\\s*(?:(?:[A-Za-z_]\\w*|\\d+|\uD558\uB098|\uD55C|\uB450|\uC138|\uBA87|\uB354)\\s*\uAC1C?\\s*(?:\uB97C|\uC744|\uB3C4)?\\s*){0,3}(?:\uCD94\uAC00|\uB9CC\uB4E4|\uC120\uC5B8)"
+  attachCuePattern: "\uBD99\uC5EC|\uBD99\uC774\uACE0|\uBD80\uCC29|\uB123\uC5B4\\s*(?:\uC8FC\uACE0|\uC918\\s*\uADF8\uB9AC\uACE0)|\uB123\uACE0"
+  prefetchSourceForCodeQuestion: 1
+  attachSourceOnUnreadSave: 1
+  useSelectedObjectScript: 1
+  carryOverLastScript: 1
+  followUpScriptCuePattern: "(?<![\uAC00-\uD7A3])(?:\uC774|\uADF8|\uC800|\uD574\uB2F9|\uC704)\\s*(?:\uC2A4\uD06C\uB9BD\uD2B8|\uCF54\uB4DC|\uD30C\uC77C|\uBA54\uC18C\uB4DC|\uBA54\uC11C\uB4DC|\uD568\uC218|\uD074\uB798\uC2A4)|(?:\uC9C0\uAE08|\uBC29\uAE08|\uC544\uAE4C)\\s*(?:\uB9CC\uB4E0|\uCD94\uAC00\uD55C|\uC791\uC131\uD55C|\uC800\uC7A5\uD55C|\uBCF8)?\\s*(?:\uADF8\\s*)?(?:\uC2A4\uD06C\uB9BD\uD2B8|\uCF54\uB4DC|\uD30C\uC77C|\uBA54\uC18C\uB4DC|\uBA54\uC11C\uB4DC|\uD568\uC218|\uD074\uB798\uC2A4)"
+  readScriptCuePattern: "\uAD6C\uC870|\uB0B4\uC6A9|\uD30C\uC545|\uBD84\uC11D|\uC124\uBA85|\uC77D\uC5B4|\uB9AC\uBDF0|\uBB50\\s*(?:\uD558|\uC57C|\uAC00\\s*\uC788)"
+  retryAssetFindWithoutType: 1
+  autoDebugLogForConsoleRequest: 1
+  consoleOutputCuePattern: "(?:\uCF58\uC194|console|Debug\\.Log|\uB514\uBC84\uADF8\\s*\uB85C\uADF8).*(?:\uD655\uC778|\uBCFC\\s*\uC218|\uBCF4\uC774|\uBCF4\uC5EC|\uBCF4\uACE0\\s*\uC2F6|\uCD9C\uB825|\uCC0D|\uB728|\uB098\uC624|\uC0AC\uC6A9|\uB123|\uCD94\uAC00)"
+  consoleOutputExcludePattern: "\uC5D0\uB7EC|\uC624\uB958|\uACBD\uACE0|error|warning|\uC9C0\uC6CC|\uC0AD\uC81C|\uC81C\uAC70|\uC5C6\uC560|\uBE7C\\s*\uC918"
+  consoleOutputInstructions: 'The user wants to SEE values in the Unity Console when pressing Play. In Unity C# that is Debug.Log (there is no console.log or Console.log). If the source already logs every value the user asked about, do not save anything: answer in Korean that the Debug.Log is already there and to press Play. Otherwise call script_save now with the SAME path and the COMPLETE file, adding Debug.Log in Start (or right where the value is computed) and keeping all existing code and logs.'
+  selectedScriptCuePattern: "(?:\uBCC0\uC218|\uD544\uB4DC)\\s*(?:\uB97C|\uC744)?\\s*(?:\uD558\uB098\\s*)?(?:\uB354\\s*)?(?:\uCD94\uAC00|\uB9CC\uB4E4|\uC120\uC5B8)|(?:\uC774|\uC120\uD0DD\uD55C)\\s*(?:\uC2A4\uD06C\uB9BD\uD2B8|\uCF54\uB4DC)"
+  newScriptCuePattern: "(?:\uC0C8|\uC0C8\uB85C\uC6B4)\\s*(?:\uC2A4\uD06C\uB9BD\uD2B8|\uD074\uB798\uC2A4)|(?:\uC2A4\uD06C\uB9BD\uD2B8|\uD074\uB798\uC2A4)\\s*(?:\uB97C|\uC744)?\\s*(?:\uD558\uB098\\s*)?(?:\uC0C8\uB85C\\s*)?(?:\uB9CC\uB4E4|\uC0DD\uC131|\uC791\uC131)"
+  sourceEditInstructions: When the user asks to change or replace a method (including Unity lifecycle methods such as Update and Start), preserve every executable statement and its behavior. Move the complete requested method body to the destination method; if that method already exists, merge the statements into it instead of creating a duplicate. Never satisfy a method replacement by commenting out or deleting the source body. If the requested move changes behavior (for example per-frame Update work becoming one-time Start work), explain the consequence and ask a focused question instead of silently changing semantics. Keep unrelated code unchanged.
+  maxUnverifiedResponseRetries: 1
+  echoSummaryNudge: The tool already ran and its REAL result is in the tool message above. Do not call it again and do not print tool_response tags. Answer the user now in plain Korean text with a short summary of that result.
+  maxIntentOnlyRetries: 2
+  intentOnlyPattern: "\uACA0\uC2B5\uB2C8\uB2E4|\uD558\uACA0|\uD560\uAC8C\uC694|\uB4DC\uB9B4\uAC8C\uC694|\uD574\uBCFC\uAC8C|\\b(I will|I'll|Let me|Let's|Now I|Next,? I)\\b"
+  intentOnlyNudge: You announced an action but did not call any tool, so nothing was executed. If the user's request is not finished, call the next tool now and output only the call JSON {"name":"tool_name","arguments":{...}}. If it is already finished, give the final answer based only on actual tool results.
+  actionRequestPattern: "(?:(?:\uC0AD\uC81C|\uC81C\uAC70|\uCD94\uAC00|\uBCC0\uACBD|\uC218\uC815|\uC0DD\uC131|\uC800\uC7A5|\uC801\uC6A9|\uBD80\uCC29|\uC5F0\uACB0|\uC124\uC815|\uC870\uC808)\\s*(?:\uD574\\s*\uC918|\uD574\uC8FC\uC138\uC694|\uD574\\s*\uC904\uB798)|(?:\uC904\uC5EC|\uBC14\uAFD4|\uACE0\uCCD0|\uC9C0\uC6CC|\uC5C6\uC560|\uBD99\uC5EC|\uB9CC\uB4E4\uC5B4|\uC62E\uACA8)(?:\\s*\uC918|\uC8FC\uC138\uC694|\\s*\uC904\uB798)?[.!?\\s\u3161\u314B\u3160]*$|(?:\uBC14\uAFC0|\uACE0\uCE60|\uC218\uC815\uD560|\uBCC0\uACBD\uD560|\uCD94\uAC00\uD560|\uC0AD\uC81C\uD560|\uC870\uC808\uD560|\uC124\uC815\uD560)\\s*\uC218\\s*\uC788(?:\uC5B4|\uB2C8|\uB098\uC694|\uC744\uAE4C)|(?:\uBC14\uAFB8\uB294|\uC218\uC815\uD558\uB294|\uBCC0\uACBD\uD558\uB294|\uCD94\uAC00\uD558\uB294)\\s*(?:\uAC70|\uAC83)?\\s*\uAC00\uB2A5|^(?:\uADF8\uB7FC|\uADF8\uB7EC\uBA74|\uC774\uBC88\uC5D4|\uC774\uBC88\uC5D0\uB294|\uB2E4\uC2DC)\\s*(?:\\d+(?:\\.\\d+)?\\s*(?:\uCD08|\uAC1C|\uBC30)?\\s*(?:\uB85C|\uC73C\uB85C)|\uC6D0\uB798\uB300\uB85C)|^\\s*\\d+(?:\\.\\d+)?\\s*(?:\uCD08|\uAC1C|\uBC30)?\\s*(?:\uB85C|\uC73C\uB85C)[.!?\\s]*$)"
+  actionRequestEndPattern: "(?:\uC0AD\uC81C|\uC81C\uAC70|\uCD94\uAC00|\uBCC0\uACBD|\uC218\uC815|\uC0DD\uC131|\uC800\uC7A5|\uC801\uC6A9|\uBD80\uCC29|\uC5F0\uACB0|\uC124\uC815|\uC870\uC808|\uD65C\uC131\uD654|\uBE44\uD65C\uC131\uD654|\uC774\uB3D9|\uD68C\uC804)\\s*(?:\uD574\\s*\uC918|\uD574\\s*\uC8FC\uC138\uC694|\uD574|\uD558\uC790|\uD574\uB77C|\uD558\uAE30)?[.!\\s]*$"
+  allowClarifyingQuestion: 1
+  actionRequestNudge: The user requested an actual Unity change, but no change tool has been executed in this request. Changing the answer text or listing components does not change Unity. Call the next available tool now using only valid call JSON. For a scene component change, first get current_scene_get_info with the OBJECT name, inspect current_scene_get_components, then call the appropriate change tool using the real sceneHandle, target and index. For existing script changes, script_read first, then script_save preserving unrelated behavior. Only claim completion after the corresponding change tool succeeds. Respect disabled tools and user cancellation.
+  allowScriptSave: 1
+  maxScriptReadChars: 16000
+  scriptDefaultFolder: Assets/LocalLLM/Generated
+  codeWithoutSaveNudge: You printed C# code as text, but nothing was saved. Printing code does not change the file. Call script_save now with the SAME path you read and code = the COMPLETE edited file that includes the requested change. Output only the call JSON.
+  saveChatLog: 1
+  chatLogFolder: LocalLLMLogs
+  allowComponentEdits: 1
+  allowMaterialEdits: 1
+  allowSceneSave: 1
+  allowPlayModeControl: 1
+  requirePlayModeApproval: 0
+  allowLayoutControl: 1
+  requireLayoutApproval: 0
+  layoutRequestPattern: "\uB808\uC774\uC544\uC6C3|layout|\uCC3D\\s*\uBC30\uCE58|2\\s*(?:by|x|\xD7|\uBC14\uC774)\\s*3|4\\s*(?:split|\uBD84\uD560)"
+  allowWindowControl: 1
+  requireWindowApproval: 0
+  windowRequestPattern: "^(?!.*(?:\uCEF4\uD3EC\uB10C\uD2B8|component|\uC2A4\uD06C\uB9BD\uD2B8|script|\uBA38\uD2F0\uB9AC\uC5BC|material))(?:.*(?:\uCF58\uC194|\uD0C0\uC784\uB77C\uC778|\uC560\uB2C8\uBA54\uC774\uC158|\uC560\uB2C8\uBA54\uC774\uD130|\uD504\uB85C\uC81D\uD2B8|\uD558\uC774\uC5B4\uB77C\uD0A4|\uACC4\uCE35|\uC778\uC2A4\uD399\uD130|\uC52C\\s*\uBDF0|\uAC8C\uC784\\s*\uBDF0|\uB77C\uC774\uD305|\uC870\uBA85|\uD504\uB85C\uD30C\uC77C\uB7EC|console|timeline|animation|animator|project|hierarchy|inspector|scene\\s*view|game\\s*view|lighting|profiler|\uCC3D|\uC708\uB3C4\uC6B0|window).*(?:\uC5F4\uC5B4|\uB2EB\uC544|\uB744\uC6CC|\uCD94\uAC00|\uC5C6\uC560|\uBE7C|\uCF1C|\uAEBC|\uBD99\uC5EC|\uC606\uC5D0|\uD0ED\uC5D0|\uD0ED\uC73C\uB85C))"
+  maxListedProperties: 40
+  maxEditedArrayElements: 256
+  autoReconnectAfterReload: 1
+  toolCallInstructions: Use native function tool_calls when a Unity action or fresh observation is requested. If native calls are unavailable, output only {"name":"tool_name","arguments":{...}} with real schema arguments. Never write tool_response tags or invent tool results. Wait for the actual tool result. For scene edits, call current_scene_get_info alone first, then use its exact sceneHandle. For a Cube mesh, current_scene_create needs primitive=Cube; omitting primitive creates an Empty object. For a fresh existence check, call current_scene_get_info with filter matching the object name; prior results are not a fresh check.
